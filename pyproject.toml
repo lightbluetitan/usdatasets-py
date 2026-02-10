@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "usdatasets"
+version = "0.1.0"
+description = "A curated collection of datasets focused on the United States for data analysis, education, and research"
+readme = "README.md"
+license = { file = "LICENSE" }
+
+authors = [
+  { name = "Renzo Caceres Rossi" }
+]
+
+requires-python = ">=3.8"
+
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Intended Audience :: Education",
+  "Topic :: Scientific/Engineering :: Information Analysis"
+]
+
+dependencies = []
